@@ -1,6 +1,7 @@
 
 # This is what I did in my fourth Coding 1 class:
-
+I have a cold and missed class today. I worked at home on the following:
+* 
 
 # This is what I did in my third Coding 1 class:
  I learned more about GitHub and continued to work in W3 Schools to learn HTML.
